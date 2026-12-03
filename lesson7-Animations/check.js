@@ -1,4 +1,6 @@
-
+/* GameHub Day 7 check panel: animations.
+   Students never change this file. It reads the rules in css/day7.css and the
+   page's computed styles; nothing has to be hovered or watched. */
 (function () {
   "use strict";
   var TOTAL = 6;
