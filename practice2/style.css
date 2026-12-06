@@ -1,0 +1,40 @@
+/* Write the CSS rules to accomplish all 5 requirements:
+1. Declare a global CSS custom property named --neon set to #00ffcc on the document root.
+2. Make .top-bar a Flexbox row where .brand and .nav-links sit on opposite ends (pushed apart to the left and right edges), 
+with 16px of padding inside the bar and items vertically centered.
+3. Style only the direct child <a> inside .nav-links (Store) using your --neon variable for the text color (do not turn Genres neon).
+4. Make .promo-box 700px wide, centered horizontally on the page, with a linear gradient background from #1a1a2e to #16213e (top to bottom) and centered text inside.
+5. Give .cta-btn a 3px solid outline in your --neon color only when navigated to via keyboard (Tab key). */
+
+:root{
+    --neon: #00ffcc
+}
+.top-bar{
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center;    
+    /* align-items:center; vertically centers the items */
+    padding:16px;
+}
+
+.nav-links > a{
+    color: var(--neon);
+    gap: 20px; 
+    /* Adds clean spacing between links */
+}
+
+.promo-box{
+    width: 700px;
+    margin: 0 auto;
+    /* Centers the 700px box horizontally */
+    padding:24px;
+    background: linear-gradient(#1a1a2e,#16213e);
+    text-align: center;
+}
+
+.cta-btn{
+    border: 3px solid var(--neon);
+    background: transparent;
+    cursor: pointer;
+    padding: 10px 20px;
+}

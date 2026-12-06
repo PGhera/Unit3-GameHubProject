@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>
+        Write the CSS rules to accomplish all 5 requirements:
+     1. Declare a global CSS custom property named --neon set to #00ffcc on the document root.
+      2. Make .top-bar a Flexbox row where .brand and .nav-links sit on opposite ends (pushed apart to the left and right edges), with 16px of padding inside the bar and items vertically centered.
+      3. Style only the direct child <a> inside .nav-links (Store) using your --neon variable for the text color (do not turn Genres neon).
+     4. Make .promo-box 700px wide, centered horizontally on the page, with a linear gradient background from #1a1a2e to #16213e (top to bottom) and centered text inside .
+     5. Give .cta-btn a 3px solid outline in your --neon color only when navigated to via keyboard (Tab key).
+    </h1>
+    <header class="top-bar">
+  <span class="brand">GameHub</span>
+  <nav class="nav-links">
+    <a href="#store">Store</a>
+    <div class="dropdown">
+      <a href="#genres">Genres</a>
+    </div>
+  </nav>
+</header>
+
+<section class="promo-box">
+  <h2>Weekend Tournament</h2>
+  <a href="#join" class="cta-btn">Join Now</a>
+</section>
+</body>
+</html>
